@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "worktrees": [
+    {
+      "path": "/srv/shop.git",
+      "head": null,
+      "branch": null,
+      "bare": true,
+      "detached": false,
+      "locked": false,
+      "prunable": false,
+      "status": null
+    },
+    {
+      "path": "/work/shop-main",
+      "head": "dfbccd9f778eb9450a1a3c5a97817b26bd031096",
+      "branch": "refs/heads/main",
+      "bare": false,
+      "detached": false,
+      "locked": false,
+      "prunable": false,
+      "status": []
+    },
+    {
+      "path": "/work/shop-login",
+      "head": "f9055bbf2224f6c764cf741ecceb31a0bed0f9ac",
+      "branch": "refs/heads/feature/login",
+      "bare": false,
+      "detached": false,
+      "locked": false,
+      "prunable": false,
+      "status": [
+        "M  src/login.py",
+        " M src/session.py",
+        "MM README.md",
+        "?? notes.txt"
+      ]
+    },
+    {
+      "path": "/work/shop-spike",
+      "head": "9464a02b5438abba97fcfc8a283f1cf8e9ea8939",
+      "branch": null,
+      "bare": false,
+      "detached": true,
+      "locked": false,
+      "prunable": false,
+      "status": []
+    },
+    {
+      "path": "/work/shop-old",
+      "head": "b0bd943fdeff95eb270517001b478d76c2ffd8f4",
+      "branch": "refs/heads/hotfix/old",
+      "bare": false,
+      "detached": false,
+      "locked": false,
+      "prunable": true,
+      "status": null
+    },
+    {
+      "path": "/mnt/usb/shop-lab",
+      "head": "dfbccd9f778eb9450a1a3c5a97817b26bd031096",
+      "branch": "refs/heads/lab",
+      "bare": false,
+      "detached": false,
+      "locked": true,
+      "prunable": false,
+      "status": []
+    }
+  ],
+  "branches": {
+    "refs/heads/main": "dfbccd9f778eb9450a1a3c5a97817b26bd031096",
+    "refs/heads/feature/login": "f9055bbf2224f6c764cf741ecceb31a0bed0f9ac",
+    "refs/heads/hotfix/old": "b0bd943fdeff95eb270517001b478d76c2ffd8f4",
+    "refs/heads/lab": "dfbccd9f778eb9450a1a3c5a97817b26bd031096",
+    "refs/heads/topic/search": "d7f12dd2aea0b7a4b818faa57ba982c17fe637e8",
+    "refs/heads/wip-a": "2247a8f95bfc1af20d81ada59f64402e5f109b26",
+    "refs/heads/wip-b": "2247a8f95bfc1af20d81ada59f64402e5f109b26"
+  },
+  "unpushed": {
+    "46e8eb38832f1b4c29eae79deb5b6dae659bcd07": [
+      "dfbccd9f778eb9450a1a3c5a97817b26bd031096"
+    ],
+    "f9055bbf2224f6c764cf741ecceb31a0bed0f9ac": [
+      "46e8eb38832f1b4c29eae79deb5b6dae659bcd07"
+    ],
+    "9464a02b5438abba97fcfc8a283f1cf8e9ea8939": [
+      "b0bd943fdeff95eb270517001b478d76c2ffd8f4"
+    ],
+    "5c3b5ab31cc9041e7f8db3c6c37e83a4b25c3719": [
+      "dfbccd9f778eb9450a1a3c5a97817b26bd031096"
+    ],
+    "7ca5d26b0be980b05528199e7c8a4d83862b643a": [
+      "5c3b5ab31cc9041e7f8db3c6c37e83a4b25c3719"
+    ],
+    "d7f12dd2aea0b7a4b818faa57ba982c17fe637e8": [
+      "7ca5d26b0be980b05528199e7c8a4d83862b643a"
+    ],
+    "2247a8f95bfc1af20d81ada59f64402e5f109b26": [
+      "dfbccd9f778eb9450a1a3c5a97817b26bd031096"
+    ]
+  }
+}
