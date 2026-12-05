@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Offline check: unit tests, then the CLI on the committed samples. Writes no file, needs no network or git.
+set -u
+cd "$(dirname "$0")" || exit 1
+export PYTHONDONTWRITEBYTECODE=1
+fail=0
+python3 -B -m unittest -q tests.test_worktree_strand_check || fail=1
+run() { python3 -B -m worktree_strand_check "$@" >/dev/null 2>&1; }
+run --snapshot samples/clean.json || { echo "expected exit 0 for samples/clean.json"; fail=1; }
+run --snapshot samples/stranded.json; [ $? -eq 1 ] || { echo "expected exit 1 for samples/stranded.json"; fail=1; }
+run --snapshot samples/missing.json; [ $? -eq 2 ] || { echo "expected exit 2 for a missing snapshot"; fail=1; }
+if [ $fail -eq 0 ]; then echo "check: OK"; else echo "check: FAILED"; fi
+exit $fail
