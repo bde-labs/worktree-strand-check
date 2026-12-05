@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "worktrees": [
+    {
+      "path": "/work/shop",
+      "head": "dfbccd9f778eb9450a1a3c5a97817b26bd031096",
+      "branch": "refs/heads/main",
+      "bare": false,
+      "detached": false,
+      "locked": false,
+      "prunable": false,
+      "status": []
+    },
+    {
+      "path": "/work/shop-docs",
+      "head": "54f0f3e6037c7636ce56086467e2286b0fc3d194",
+      "branch": "refs/heads/docs",
+      "bare": false,
+      "detached": false,
+      "locked": false,
+      "prunable": false,
+      "status": []
+    },
+    {
+      "path": "/work/shop-review",
+      "head": "b0bd943fdeff95eb270517001b478d76c2ffd8f4",
+      "branch": null,
+      "bare": false,
+      "detached": true,
+      "locked": false,
+      "prunable": false,
+      "status": []
+    }
+  ],
+  "branches": {
+    "refs/heads/main": "dfbccd9f778eb9450a1a3c5a97817b26bd031096",
+    "refs/heads/docs": "54f0f3e6037c7636ce56086467e2286b0fc3d194",
+    "refs/heads/docs-backup": "54f0f3e6037c7636ce56086467e2286b0fc3d194",
+    "refs/heads/release": "b0bd943fdeff95eb270517001b478d76c2ffd8f4"
+  },
+  "unpushed": {
+    "54f0f3e6037c7636ce56086467e2286b0fc3d194": [
+      "dfbccd9f778eb9450a1a3c5a97817b26bd031096"
+    ]
+  }
+}
